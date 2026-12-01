@@ -16,20 +16,21 @@
 
 <table>
 <tr>
-<td valign="top" width="60%">
+<td valign="middle" width="60%">
 
-##  About Me
+## About Me
 
-**물류의 문제를 코드와 데이터로 푸는 사람**이 되려고 합니다.
+**현장의 비효율을 데이터와 최적화 시스템으로 풀어내는 사람이 되고자 합니다.**
 
-소규모 식당의 재고를 지켜보고 발주까지 제안하는 AI 매장 비서 **Keeping**을 만들었고, Purdue 연구 프로그램에서 예측을 최적화로 잇는 방법을 배웠습니다. 창업동아리 대표와 창업탐색팀 팀장으로 기획도 해 본 만큼, 현장과 개발 양쪽을 이해하는 개발자가 되고 싶습니다.
+유통·물류 도메인 지식과 컴퓨터공학 역량을 결합해 데이터 예측을 실제 운영의 의사결정으로 연결하는 솔루션을 고민합니다. 소규모 식당 재고·발주 비서 **Keeping**을 개발하고 Purdue 연구 프로그램에서 예측과 수리적 최적화를 결합하는 방법론을 연구했습니다.
 
-- 🎓 경상국립대학교 유통물류학 & 컴퓨터공학 복수전공
-- 🔍 관심 분야: BigData, AI Agent, Computer Engineering, Distribution & Logistics
+- 🎓 경상국립대학교 스마트유통물류학과 & 컴퓨터공학 복수전공
+- 💡 창업동아리 대표 / 창업탐색팀 팀장 (문제 정의 및 서비스 기획·리딩)
+- 🔍 관심 분야: Distribution & Logistics, Big Data, AI Agent, Optimization
 
 </td>
 <td valign="top" width="40%">
-<img width="100%" alt="뉴욕" src="https://github.com/user-attachments/assets/acfe2d21-f0af-4bfd-a658-38b5c87b8e36" />
+<img width="100%" alt="뉴욕" src="assets/nyc.jpg" />
 </td>
 </tr>
 </table>
