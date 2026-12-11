@@ -14,10 +14,6 @@
 
 <br />
 
-<table>
-<tr>
-<td valign="middle" width="60%">
-
 ## About Me
 
 **현장의 비효율을 데이터와 최적화 시스템으로 풀어내는 사람이 되고자 합니다.**
@@ -28,12 +24,7 @@
 - 💡 창업동아리 대표 / 창업탐색팀 팀장 (문제 정의 및 서비스 기획·리딩)
 - 🔍 관심 분야: Distribution & Logistics, Big Data, AI Agent, Optimization
 
-</td>
-<td valign="top" width="40%">
-<img width="100%" alt="이동건 증명사진" src="assets/profile.jpg" />
-</td>
-</tr>
-</table>
+<br />
 
 ## 관심 직무
 
