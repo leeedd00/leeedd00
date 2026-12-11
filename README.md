@@ -30,7 +30,7 @@
 
 </td>
 <td valign="top" width="40%">
-<img width="100%" alt="뉴욕" src="assets/nyc.jpg" />
+<img width="100%" alt="이동건 증명사진" src="assets/profile.jpg" />
 </td>
 </tr>
 </table>
