@@ -50,7 +50,7 @@
 <!-- 항목 수정: scripts/timeline.py 의 ITEMS 를 고친 뒤 `python3 scripts/timeline.py` 실행 -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" alt="2023.03 – 현재 경상국립대학교 유통물류학 & 컴퓨터공학 복수전공 / 2025.01 – 2025.12 유통물류학과 학생회 총무 / 2025.07 – 2025.08 De La Salle University 어학연수 / 2026.06 – 2026.07 Purdue University 빅데이터 해외 연구 프로그램 / 2026.07 모두의 창업 1차 1라운드 선정 (Keeping)" width="680">
+  <img src="assets/timeline-light.svg" alt="2026.07 창업: 모두의 창업 1차 1라운드 선정 (Keeping) / 2026.06 – 2026.07 연구: Purdue University 빅데이터 해외 연구 프로그램 / 2026.03 – 2026.06 프로젝트: Keeping 고도화 / 2025.11 – 2025.12 창업: 동남권 린스타트업 스쿨 MVP 외주 발주 · 관리 / 2025.09 – 2025.12 프로젝트: Keeping 1차 / 2025.07 – 2025.08 어학연수: De La Salle University / 2025.01 – 2025.12 학생회: 유통물류학과 학생회 총무 / 2024.09 – 2024.12 동아리: 동남권 창업동아리 「SS」 대표 / 2023.03 – 현재 학력: 경상국립대학교 스마트유통물류학과 & 컴퓨터공학 복수전공" width="760">
 </picture>
 
 <br />
