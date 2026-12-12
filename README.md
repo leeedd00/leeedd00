@@ -20,9 +20,6 @@
 
 유통·물류 도메인 지식과 컴퓨터공학 역량을 결합해 데이터 예측을 실제 운영의 의사결정으로 연결하는 솔루션을 고민합니다. 소규모 식당 재고·발주 비서 **Keeping**을 개발하고 Purdue 연구 프로그램에서 예측과 수리적 최적화를 결합하는 방법론을 연구했습니다.
 
-- 🎓 경상국립대학교 스마트유통물류학과 & 컴퓨터공학 복수전공
-- 🔍 관심 분야: Distribution & Logistics, Big Data, AI Agent, Optimization
-
 <br />
 
 ## 관심 직무
@@ -36,28 +33,24 @@
 
 ## 🚀 Projects
 
-> 프로젝트 이름을 누르면 [포트폴리오 사이트](https://leeedd00.github.io)의 상세 페이지로 이동합니다.
-
 | 프로젝트 | 한 줄 요약 |
 |----------|-----------|
-| [**스핀들 진동 양불 판정 AI (팩토리해커)**](https://leeedd00.github.io/awards/wia-2026/) | 제조 빅데이터 분석 경진대회 대상. 공작기계 스핀들의 3축 진동 데이터만으로 OK/NG를 판정하는 AI. 베이지안 로지스틱 회귀와 판정 규칙을 결합해 불량 놓침 0건, 검사원이 못 잡은 불량 21건 전부 검출 (2026) |
-| [**Keeping 1차: 웹 재고·발주 자동화 플랫폼**](https://leeedd00.github.io/projects/keeping-web/) | 도매시장 시세를 매장 단위 수요로 바꾸는 전처리 파이프라인과 앙상블 수요예측 모델(MAPE 29%→16%) (2025) |
 | [**ON:CUE: AI 행사 운영 플랫폼**](https://leeedd00.github.io/awards/dongnam-startup-2026/) | 동남권 대학생 창업 & 아이디어톤 경진대회 최우수상. 스태프의 음성을 AI가 받아 적어 돌발 상황 카드로 정리하고 처리 순서와 인력 배치를 제안. 팀장 · 개발 (커밋 60건 중 34건) (2026) |
+| [**스핀들 진동 양불 판정 AI (팩토리해커)**](https://leeedd00.github.io/awards/wia-2026/) | 제조 빅데이터 분석 경진대회 대상. 공작기계 스핀들의 3축 진동 데이터만으로 OK/NG를 판정하는 AI. 베이지안 로지스틱 회귀와 판정 규칙을 결합해 불량 놓침 0건, 검사원이 못 잡은 불량 21건 전부 검출 (2026) |
+| [**기후변화 대응 작물 수확량 예측 · 최적 재배치**](https://leeedd00.github.io/projects/purdue/) | Purdue 해외 연구 프로그램 팀 프로젝트. 2,600개 카운티 기후 데이터로 수확량을 예측하고 메타휴리스틱으로 최적 작물 배치를 도출 (농지 8% 재배치로 온난화 손실 17% 회복) (2026) |
 | [**Keeping 2차: AI 매장 비서 앱**](https://leeedd00.github.io/projects/keeping/) | 재고 부족·소비기한 임박을 감지해 발주 초안을 만들고, 승인만 하면 장바구니·결제·입고까지 이어지는 소규모 식당용 모바일 앱 (2026) |
-| [**기후변화 대응 작물 수확량 예측 · 최적 재배치**](https://leeedd00.github.io/projects/purdue/) | Purdue 해외 연구 프로그램 팀 프로젝트. 2,600개 카운티 기후 데이터로 수확량을 예측하고 메타휴리스틱으로 최적 작물 배치를 도출 (농지 8% 재배치로 온난화 손실 17% 회복) |
 | [**동남권 린스타트업 스쿨: 재고관리 앱 MVP 외주 발주**](https://leeedd00.github.io/projects/lean-startup-mvp/) | 과업지시서 작성부터 개발사 검수·인수까지 발주자 역할로 안드로이드 MVP 제작 관리 (2025) |
+| [**Keeping 1차: 웹 재고·발주 자동화 플랫폼**](https://leeedd00.github.io/projects/keeping-web/) | 도매시장 시세를 매장 단위 수요로 바꾸는 전처리 파이프라인과 앙상블 수요예측 모델(MAPE 29%→16%) (2025) |
 
 <br />
 
 ## 🎓 Education & Experience
 
-| 기간 | 내용 |
-|------|------|
-| 2023.03 – 현재 | 경상국립대학교 유통물류학 & 컴퓨터공학 복수전공 |
-| 2025.01 – 2025.12 | 유통물류학과 학생회 총무 |
-| 2025.07 – 2025.08 | De La Salle University 어학연수 (필리핀 마닐라) |
-| 2026.06 – 2026.07 | Purdue University 빅데이터 해외 연구 프로그램 |
-| 2026.07 | 모두의 창업 1차 1라운드 선정 (Keeping) |
+<!-- 항목 수정: scripts/timeline.py 의 ITEMS 를 고친 뒤 `python3 scripts/timeline.py` 실행 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" alt="2023.03 – 현재 경상국립대학교 유통물류학 & 컴퓨터공학 복수전공 / 2025.01 – 2025.12 유통물류학과 학생회 총무 / 2025.07 – 2025.08 De La Salle University 어학연수 / 2026.06 – 2026.07 Purdue University 빅데이터 해외 연구 프로그램 / 2026.07 모두의 창업 1차 1라운드 선정 (Keeping)" width="680">
+</picture>
 
 <br />
 
